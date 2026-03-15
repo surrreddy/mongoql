@@ -1,1 +1,1 @@
-# mongoql
+Sync sql tables to mongo
